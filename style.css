@@ -1,0 +1,10 @@
+body{
+    margin: auto;
+}
+header {
+    background-image: linear-gradient(to right, blue, yellow);
+    
+    background-color: blue;
+    padding: 50px;
+    text-align: center;
+}
